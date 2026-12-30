@@ -18,7 +18,6 @@ class CreateMeetingsTable(Migration):
             table.string("status", 30).default("scheduled")
             table.timestamps()
             table.foreign("created_by").references("id").on("users")
-         
 
     def down(self):
         """

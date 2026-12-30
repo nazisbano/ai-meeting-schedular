@@ -554,4 +554,3 @@ def confirm_schedule(request: MeetingConfirmationRequest):
             status_code=500,
             detail=f"Meeting confirmation failed: {str(e)}"
         )
-
