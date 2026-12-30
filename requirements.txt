@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+masonite-framework-orm
+pydantic
+pydantic-settings
+python-dotenv
+anthropic
+google-genai
+pytest
+httpx
+groq
